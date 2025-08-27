@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Tavola - Auténtica Cocina Italiana en Rosarito</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body class="bg-gray-50 text-gray-900 font-serif">
+
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-red-700 hover:text-red-900 transition duration-300">Bella Tavola</a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#menu" class="text-gray-700 hover:text-red-700 transition duration-300">Menú</a>
+                <a href="#about" class="text-gray-700 hover:text-red-700 transition duration-300">Acerca de Nosotros</a>
+                <a href="#gallery" class="text-gray-700 hover:text-red-700 transition duration-300">Galería</a>
+                <a href="#chefs" class="text-gray-700 hover:text-red-700 transition duration-300">Nuestros Chefs</a>
+                <a href="#contact" class="text-gray-700 hover:text-red-700 transition duration-300">Contacto</a>
+                <a href="#reservations" class="bg-red-700 text-white px-5 py-3 rounded-full hover:bg-red-900 transition duration-300">Reservaciones</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-toggle" class="focus:outline-none">
+                    <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div class="hidden md:hidden bg-white shadow-md absolute top-full left-0 w-full" id="mobile-menu">
+            <div class="px-6 py-4 flex flex-col space-y-3">
+                <a href="#menu" class="text-gray-700 hover:text-red-700 transition duration-300">Menú</a>
+                <a href="#about" class="text-gray-700 hover:text-red-700 transition duration-300">Acerca de Nosotros</a>
+                <a href="#gallery" class="text-gray-700 hover:text-red-700 transition duration-300">Galería</a>
+                <a href="#chefs" class="text-gray-700 hover:text-red-700 transition duration-300">Nuestros Chefs</a>
+                <a href="#contact" class="text-gray-700 hover:text-red-700 transition duration-300">Contacto</a>
+                <a href="#reservations" class="bg-red-700 text-white px-5 py-3 rounded-full hover:bg-red-900 transition duration-300 inline-block w-full text-center">Reservaciones</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero bg-hero-image bg-cover bg-center min-h-screen pt-24 flex items-center justify-center text-white text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 animate__animated animate__fadeInDown animate__delay-0.5s">Bella Tavola</h1>
+            <p class="text-lg md:text-xl mb-8 animate__animated animate__fadeInUp animate__delay-0.7s">Auténtica Cocina Italiana con Pasión y Elegancia en Rosarito</p>
+            <a href="#menu" class="bg-red-700 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-red-900 transition duration-300 animate__animated animate__pulse animate__infinite animate__delay-1s inline-block">Ver Nuestro Menú</a>
+        </div>
+        <div class="absolute top-0 left-0 w-full h-full bg-black opacity-50"></div>
+    </section>
+
+    <section id="menu" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-red-700 mb-12 animate__animated animate__fadeIn">Nuestro Exquisito Menú</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate__animated animate__fadeInUp">
+                    <img src="src/img/sc.jpg" alt="Spaghetti alla Carbonara" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Spaghetti alla Carbonara</h3>
+                        <p class="text-gray-600 mb-3">Salsa cremosa de huevo, guanciale, queso pecorino romano y pimienta negra.</p>
+                        <span class="text-red-700 font-bold">$18.50</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate__animated animate__fadeInUp animate__delay-100ms">
+                    <img src="src/img/pm.webp" alt="Pizza Margherita" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Pizza Margherita</h3>
+                        <p class="text-gray-600 mb-3">Salsa de tomate, mozzarella fresca, albahaca y un toque de aceite de oliva.</p>
+                        <span class="text-red-700 font-bold">$15.00</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate__animated animate__fadeInUp animate__delay-200ms">
+                    <img src="src/img/lb.webp" alt="Lasagna Bolognese" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Lasagna Bolognese</h3>
+                        <p class="text-gray-600 mb-3">Capas de pasta, salsa boloñesa rica, bechamel y queso parmesano.</p>
+                        <span class="text-red-700 font-bold">$20.00</span>
+                    </div>
+                </div>
+                </div>
+            <div class="text-center mt-10 animate__animated animate__fadeIn">
+                <a href="#" class="bg-red-700 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-red-900 transition duration-300">Ver Menú Completo</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                <div class="animate__animated animate__fadeInLeft">
+                    <h2 class="text-4xl font-bold text-red-700 mb-8">Acerca de Bella Tavola</h2>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        En Bella Tavola, nuestra pasión es llevar los sabores auténticos de Italia a Rosarito. Fundado por la familia Rossi, originaria de la Toscana, nuestro restaurante se dedica a utilizar ingredientes frescos y de la más alta calidad, muchos de ellos importados directamente de Italia.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        Nuestros chefs expertos combinan recetas tradicionales con un toque moderno para crear una experiencia culinaria inolvidable. Desde nuestras pastas hechas a mano hasta nuestras pizzas horneadas a la leña y nuestros deliciosos postres, cada plato está preparado con amor y dedicación.
+                    </p>
+                    <a href="#chefs" class="bg-red-700 text-white px-6 py-3 rounded-full text-lg font-semibold hover:bg-red-900 transition duration-300">Conoce a Nuestros Chefs</a>
+                </div>
+                <div class="animate__animated animate__fadeInRight">
+                    <img src="src/img/hero.png" alt="Interior de Bella Tavola" class="rounded-lg shadow-md">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-red-700 mb-12 animate__animated animate__fadeIn">Nuestra Galería</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-lg shadow-md animate__animated animate__slideInLeft">
+                    <img src="src/img/pf.jpg" alt="Pasta Fresca" class="w-full h-64 object-cover transform hover:scale-110 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md animate__animated animate__slideInUp">
+                    <img src="src/img/ms.jpg" alt="Mesa Servida" class="w-full h-64 object-cover transform hover:scale-110 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md animate__animated animate__slideInRight">
+                    <img src="src/img/hl.webp" alt="Horno de Leña" class="w-full h-64 object-cover transform hover:scale-110 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md animate__animated animate__slideInLeft animate__delay-100ms">
+                    <img src="src/img/dp.webp" alt="Detalle de Plato" class="w-full h-64 object-cover transform hover:scale-110 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md animate__animated animate__slideInDown animate__delay-100ms">
+                    <img src="src/img/cv.webp" alt="Copas de Vino" class="w-full h-64 object-cover transform hover:scale-110 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md animate__animated animate__slideInRight animate__delay-100ms">
+                    <img src="src/img/pt.webp" alt="Postre Tiramisú" class="w-full h-64 object-cover transform hover:scale-110 transition duration-300">
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="reservations" class="py-20 bg-hero-image bg-cover bg-center text-white bg-fixed">
+        <div class="bg-black bg-opacity-70 py-16">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold mb-10 animate__animated animate__fadeIn">Reserva tu Mesa</h2>
+                <form class="max-w-lg mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 animate__animated animate__fadeInUp">
+                    <div>
+                        <label for="date" class="block text-lg mb-2">Fecha</label>
+                        <input type="date" id="date" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                    </div>
+                    <div>
+                        <label for="time" class="block text-lg mb-2">Hora</label>
+                        <input type="time" id="time" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                    </div>
+                    <div>
+                        <label for="guests" class="block text-lg mb-2">Número de Personas</label>
+                        <select id="guests" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5+</option>
+                        </select>
+                    </div>
+                    <div class="md:col-span-2">
+                        <button type="submit" class="bg-red-700 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-red-900 transition duration-300 w-full">Realizar Reserva</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-red-700 mb-12 animate__animated animate__fadeIn">Contáctanos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="animate__animated animate__fadeInLeft">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Información de Contacto</h3>
+                    <p class="text-gray-700 mb-2"><i class="fas fa-map-marker-alt text-red-700 mr-2"></i> Calle Gómez, Rosarito, Baja California, México</p>
+                    <p class="text-gray-700 mb-2"><i class="fas fa-phone text-red-700 mr-2"></i> +52 (661) 313-7611</p>
+                    <p class="text-gray-700 mb-2"><i class="fas fa-envelope text-red-700 mr-2"></i> info@bellatavola.com</p>
+                    <h3 class="text-2xl font-semibold text-gray-800 mt-6 mb-4">Horario de Atención</h3>
+                    <p class="text-gray-700 mb-2">Lunes - Domingo: 12:00 PM - 10:00 PM</p>
+                </div>
+                <form class="animate__animated animate__fadeInRight">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Envíanos un Mensaje</h3>
+                    <div class="mb-4">
+                        <label for="name" class="block text-gray-700 text-sm font-bold mb-2">Nombre</label>
+                        <input type="text" id="name" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-gray-700 text-sm font-bold mb-2">Correo Electrónico</label>
+                        <input type="email" id="email" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                    </div>
+                    <div class="mb-4">
+                        <label for="message" class="block text-gray-700 text-sm font-bold mb-2">Mensaje</label>
+                        <textarea id="message" rows="4" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"></textarea>
+                    </div>
+                    <button type="submit" class="bg-red-700 text-white px-5 py-3 rounded-full font-semibold hover:bg-red-900 transition duration-300">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <p>&copy; 2023 Bella Tavola. Todos los derechos reservados.</p>
+            <div class="flex space-x-4 mt-4 md:mt-0">
+                <a href="#" class="text-gray-400 hover:text-red-700 transition duration-300"><i class="fab fa-facebook-f fa-lg"></i></a>
+                <a href="#" class="text-gray-400 hover:text-red-700 transition duration-300"><i class="fab fa-instagram fa-lg"></i></a>
+                <a href="#" class="text-gray-400 hover:text-red-700 transition duration-300"><i class="fab fa-twitter fa-lg"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="src/js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"></script>
+</body>
+</html>
